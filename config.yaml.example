@@ -1,0 +1,18 @@
+# Example config file for trading-agent
+mode: dryrun  # dryrun or live
+adapter: deriv  # name of adapter to use (deriv, exness, ...)
+symbols:
+  - BTCUSD
+  - EURUSD
+
+deriv:
+  token: "YOUR_DERIV_API_TOKEN"
+  simulated: true
+
+exness:
+  api_key: "YOUR_EXNESS_KEY"
+  simulated: true
+
+signal:
+  short_window: 5
+  long_window: 20
